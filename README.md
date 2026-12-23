@@ -1,2 +1,2 @@
 # independent-in-JAVA
-training Java
+Independent training in Java 🍵
