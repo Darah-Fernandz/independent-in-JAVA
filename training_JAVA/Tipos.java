@@ -1,5 +1,5 @@
 
-public class TipoA {
+public class Tipos {
     public static void main(String[] args) {
         /*CLASSES PRIMITIVAS*/
         /*byte idade = 24;
